@@ -1,0 +1,23 @@
+[
+  {
+    "question_id": "c147c10f-733a-4d40-b7d1-0e5f819ac64e_2_0",
+    "question": "Harish, recognizing your 0 years of professional experience, we're interested in understanding how you apply your skills. Could you describe a significant personal project or academic assignment where you utilized Python for data analysis and machine learning to solve a specific problem or answer a research question? Please walk us through the challenge, your approach, and the key insights or outcomes you achieved.",
+    "category": "hr",
+    "difficulty": "medium",
+    "level": 2,
+    "level_name": "HR Behavioral",
+    "weight": 0.9,
+    "expected_keywords": [
+      "Python",
+      "Data Analysis",
+      "Machine Learning",
+      "project",
+      "challenge",
+      "approach",
+      "insights",
+      "outcomes",
+      "problem-solving"
+    ],
+    "order": 1
+  }
+]

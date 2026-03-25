@@ -1,0 +1,100 @@
+{
+  "assessment_id": "60d6f024-76e2-477b-a64e-af444ecda616",
+  "user_id": "ec5192e7-083c-4931-982a-d7ce418659cd",
+  "total_questions": 10,
+  "correct_answers": 0,
+  "score_percentage": 0.0,
+  "category_breakdown": {
+    "technical": {
+      "total_questions": 10,
+      "average_score": 0.05,
+      "percentage": 5.0
+    }
+  },
+  "detailed_feedback": [
+    {
+      "question": "A high-traffic API experiences frequent denial-of-service attempts and legitimate bursts of traffic, leading to service degradation. Design a robust rate-limiting mechanism for this API, considering its deployment across multiple instances.",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "The user's answer is empty. Please provide an answer to evaluate against the question and keywords.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Explain the role of a 'sidecar' pattern in a service mesh architecture.",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "The answer is empty. Please provide an answer to be evaluated.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "How would you design a system to detect and prevent 'race conditions' in a multi-threaded application updating shared resources?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "The answer provided is empty. Please provide an answer to be evaluated.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "A high cyclomatic complexity value for a function primarily indicates which of the following?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: D",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which technique is commonly used to mitigate the 'cold start' problem in serverless functions?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: C",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Compare and contrast two different approaches to managing configuration in a cloud-native application, highlighting their suitability for different scenarios.",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "The provided answer is empty. Please provide content to be evaluated.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "A new feature requires processing user activity events (clicks, views) in near real-time for personalized recommendations. Design a scalable architecture using event streams.",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "The user's answer is empty. Please provide an answer to evaluate.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Discuss the implications of 'cache invalidation' being a hard problem and suggest a robust strategy for a common web application scenario.",
+      "your_answer": "",
+      "score": 0.5,
+      "feedback": "Evaluation failed",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "For a database table containing user comments, which indexing strategy would be most suitable for efficiently searching for keywords within the comment text?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: C",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What are the challenges of performing distributed transactions across multiple microservices, and how can they be mitigated?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "The answer is empty. Please provide content to be evaluated against the question and expected keywords.",
+      "category": "technical",
+      "difficulty": "medium"
+    }
+  ],
+  "improvement_areas": [
+    "Focus on technical questions - current score: 5.0%"
+  ],
+  "date": "2026-02-25T20:49:48.865192"
+}

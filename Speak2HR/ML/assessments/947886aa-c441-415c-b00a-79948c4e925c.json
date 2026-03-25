@@ -1,0 +1,196 @@
+{
+  "assessment_id": "947886aa-c441-415c-b00a-79948c4e925c",
+  "user_id": "1763461032521",
+  "role": "Software Engineer",
+  "difficulty": "medium",
+  "category": "technical",
+  "questions": [
+    {
+      "question_id": "947886aa-c441-415c-b00a-79948c4e925c_0",
+      "question": "You are building a real-time collaborative document editor. Concurrent users might modify the same section. Describe your strategy to handle conflicting changes, considering both eventual consistency and minimizing user frustration. What data structures and algorithms might you employ to achieve this?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "scenario",
+      "expected_keywords": [
+        "Operational Transformation",
+        "CRDT",
+        "Concurrency",
+        "Conflict Resolution",
+        "Real-time"
+      ],
+      "time_limit_seconds": 180,
+      "correct_answer": "Operational Transformation (OT) or Conflict-free Replicated Data Types (CRDTs) should be mentioned. Discussion of locking mechanisms and their drawbacks in real-time scenarios is expected.  Emphasis should be placed on minimizing latency and providing a near real-time experience."
+    },
+    {
+      "question_id": "947886aa-c441-415c-b00a-79948c4e925c_1",
+      "question": "Which of the following scenarios is MOST suitable for using a NoSQL document database over a relational database?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A. Managing financial transactions where ACID properties are critical.",
+        "B. Storing sensor data from IoT devices with varying attributes.",
+        "C. Maintaining a strict schema for product inventory management.",
+        "D. Building a complex reporting system requiring numerous joins."
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "NoSQL",
+        "Document Database",
+        "IoT",
+        "Schema Flexibility"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "B"
+    },
+    {
+      "question_id": "947886aa-c441-415c-b00a-79948c4e925c_2",
+      "question": "Explain the concept of 'backpressure' in reactive programming. Why is it important and how can it be implemented?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Backpressure",
+        "Reactive Programming",
+        "Data Stream",
+        "Flow Control"
+      ],
+      "time_limit_seconds": 90,
+      "correct_answer": "Backpressure is a mechanism to prevent downstream components from being overwhelmed by upstream components in a data stream. It's crucial for stability and resource management, implemented through techniques like buffering, dropping, or slowing down the data emission rate."
+    },
+    {
+      "question_id": "947886aa-c441-415c-b00a-79948c4e925c_3",
+      "question": "Consider you have a microservice architecture where a 'Order Service' depends on 'Inventory Service'. The Inventory Service becomes temporarily unavailable. What strategies would you employ to handle this failure and prevent cascading failures in the Order Service?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "scenario",
+      "expected_keywords": [
+        "Circuit Breaker",
+        "Microservices",
+        "Resilience",
+        "Retry",
+        "Fallbacks"
+      ],
+      "time_limit_seconds": 180,
+      "correct_answer": "Circuit Breaker pattern, retries with exponential backoff, caching fallback data, and graceful degradation of functionality should be discussed.  The importance of monitoring and alerting on service failures should also be mentioned."
+    },
+    {
+      "question_id": "947886aa-c441-415c-b00a-79948c4e925c_4",
+      "question": "What is the purpose of a 'sidecar' proxy in a service mesh architecture?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Sidecar Proxy",
+        "Service Mesh",
+        "Observability",
+        "Traffic Management",
+        "Decoupling"
+      ],
+      "time_limit_seconds": 90,
+      "correct_answer": "A sidecar proxy intercepts all inbound and outbound traffic for a service, providing functionalities like traffic management, security, and observability without modifying the application code. It decouples these concerns from the core business logic."
+    },
+    {
+      "question_id": "947886aa-c441-415c-b00a-79948c4e925c_5",
+      "question": "Which data structure would be the MOST efficient for implementing a Least Recently Used (LRU) cache with O(1) average time complexity for both get and put operations?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A. Array",
+        "B. Linked List",
+        "C. Hash Table and Doubly Linked List",
+        "D. Binary Search Tree"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "LRU Cache",
+        "Hash Table",
+        "Doubly Linked List",
+        "O(1)"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "C"
+    },
+    {
+      "question_id": "947886aa-c441-415c-b00a-79948c4e925c_6",
+      "question": "You are tasked with optimizing a database query that retrieves data from a large table. The query currently takes a long time to execute. Besides adding indexes, what other optimization techniques can you apply to improve its performance?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "scenario",
+      "expected_keywords": [
+        "Database Optimization",
+        "Query Performance",
+        "Partitioning",
+        "Materialized Views",
+        "Indexing"
+      ],
+      "time_limit_seconds": 180,
+      "correct_answer": "Partitioning, query rewriting, using materialized views, optimizing data types, and reducing the number of rows returned (e.g., using LIMIT or pagination) are valid answers.  The response should showcase an understanding of database internals and performance tuning."
+    },
+    {
+      "question_id": "947886aa-c441-415c-b00a-79948c4e925c_7",
+      "question": "What are the key differences between symmetric and asymmetric encryption, and when would you choose one over the other?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Symmetric Encryption",
+        "Asymmetric Encryption",
+        "Public Key",
+        "Private Key",
+        "Key Exchange"
+      ],
+      "time_limit_seconds": 90,
+      "correct_answer": "Symmetric encryption uses the same key for encryption and decryption, while asymmetric uses a public and private key pair. Symmetric is faster but requires secure key exchange. Asymmetric is slower but allows secure key exchange without a shared secret."
+    },
+    {
+      "question_id": "947886aa-c441-415c-b00a-79948c4e925c_8",
+      "question": "Which of the following is NOT a common use case for message queues (e.g., RabbitMQ, Kafka)?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A. Decoupling microservices",
+        "B. Handling asynchronous tasks",
+        "C. Implementing real-time chat applications",
+        "D. Storing persistent data for long-term archiving"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Message Queue",
+        "RabbitMQ",
+        "Kafka",
+        "Asynchronous Processing"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "D"
+    },
+    {
+      "question_id": "947886aa-c441-415c-b00a-79948c4e925c_9",
+      "question": "Explain the concept of 'Infrastructure as Code' (IaC) and provide examples of tools used for implementing it.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A. Only writing documentation for your infrastructure.",
+        "B. Managing and provisioning infrastructure through code, rather than manual processes.",
+        "C. Simply using a GUI to manage cloud resources.",
+        "D. A way to avoid writing code for your application."
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Infrastructure as Code",
+        "IaC",
+        "Terraform",
+        "Ansible",
+        "CloudFormation"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "B"
+    }
+  ],
+  "date": "2025-11-19T12:15:25.105413"
+}

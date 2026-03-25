@@ -1,0 +1,100 @@
+{
+  "assessment_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958",
+  "user_id": "ec5192e7-083c-4931-982a-d7ce418659cd",
+  "total_questions": 10,
+  "correct_answers": 1,
+  "score_percentage": 10.0,
+  "category_breakdown": {
+    "technical": {
+      "total_questions": 10,
+      "average_score": 0.1,
+      "percentage": 10.0
+    }
+  },
+  "detailed_feedback": [
+    {
+      "question": "Which principle states that a software entity (class, module, function, etc.) should be open for extension, but closed for modification?",
+      "your_answer": "C) Open/Closed Principle",
+      "score": 1.0,
+      "feedback": "Correct!",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What does 'idempotency' mean in the context of an API endpoint?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: B) Calling the endpoint multiple times with the same parameters has the same effect as calling it once",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "How does 'backpressure' manifest in a data streaming or reactive system, and what is its significance?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "No answer was provided for evaluation.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Your team is considering adopting a 'shift-left' approach to quality assurance. What does this mean in practice, and what changes would it bring to your development process?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "The answer provided is empty. Please provide an answer to be evaluated.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "In object-oriented programming, what is the main purpose of the Strategy design pattern?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: B) To define a family of algorithms, encapsulate each one, and make them interchangeable",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Explain the concept of 'technical debt' and how it impacts software development over time.",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "The provided answer is empty. Please provide content to be evaluated against the question and expected keywords.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which architectural style is characterized by a central 'event bus' or 'message broker' that facilitates communication between loosely coupled components?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: C) Event-Driven Architecture",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is a 'deadlock' in concurrent programming, and how can it be prevented or resolved?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "The answer provided is empty. Please provide content to be evaluated.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Your team is experiencing frequent merge conflicts when working on a large codebase, especially on configuration files and shared utility classes. What strategies or tools would you suggest to mitigate these conflicts and improve team productivity?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "No answer provided. Please provide an answer to be evaluated against the question and keywords.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What are the main benefits of using a container orchestration platform like Kubernetes compared to managing individual Docker containers manually?",
+      "your_answer": "",
+      "score": 0.0,
+      "feedback": "The answer is empty. Please provide an answer to be evaluated.",
+      "category": "technical",
+      "difficulty": "medium"
+    }
+  ],
+  "improvement_areas": [
+    "Focus on technical questions - current score: 10.0%"
+  ],
+  "date": "2026-02-26T16:02:40.680868"
+}

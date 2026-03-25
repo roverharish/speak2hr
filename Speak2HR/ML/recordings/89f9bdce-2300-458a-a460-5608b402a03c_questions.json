@@ -1,0 +1,103 @@
+[
+  {
+    "question_id": "89f9bdce-2300-458a-a460-5608b402a03c_1_0",
+    "question": "Given your 2 years of experience, particularly with skills in areas like Node.js, React, and Machine Learning, what specifically motivated you to apply for this Software Engineer position and how do you envision your unique background contributing to our team's success?",
+    "category": "hr",
+    "difficulty": "easy",
+    "level": 1,
+    "level_name": "HR Basic",
+    "weight": 0.8,
+    "expected_keywords": [
+      "2 years experience",
+      "motivation",
+      "Software Engineer",
+      "Node.js",
+      "React",
+      "Machine Learning",
+      "contribution"
+    ],
+    "order": 1
+  },
+  {
+    "question_id": "89f9bdce-2300-458a-a460-5608b402a03c_3_0",
+    "question": "Can you explain what Node.js is and describe one key advantage it offers for developing backend services, based on your 2 years of experience?",
+    "category": "technical",
+    "difficulty": "easy",
+    "level": 3,
+    "level_name": "Tech Simple",
+    "weight": 1.0,
+    "expected_keywords": [
+      "JavaScript runtime",
+      "event-driven",
+      "non-blocking I/O",
+      "asynchronous",
+      "scalability",
+      "performance",
+      "server-side"
+    ],
+    "order": 2
+  },
+  {
+    "question_id": "89f9bdce-2300-458a-a460-5608b402a03c_4_0",
+    "question": "Given your 2 years of experience, how would you implement a functional React component that fetches and displays a list of data from a REST API, ensuring basic error handling is in place for the API request?",
+    "category": "technical",
+    "difficulty": "easy",
+    "level": 4,
+    "level_name": "Tech Basic",
+    "weight": 1.1,
+    "expected_keywords": [
+      "React functional component",
+      "useState",
+      "useEffect",
+      "fetch API",
+      "Axios",
+      "error handling",
+      "try-catch",
+      "JSX"
+    ],
+    "order": 3
+  },
+  {
+    "question_id": "89f9bdce-2300-458a-a460-5608b402a03c_5_0",
+    "question": "Given your experience with Machine Learning, Node.js, and React, how would you design and implement a real-time product recommendation system for an e-commerce platform? Focus on the architectural choices for integrating a machine learning model (e.g., a collaborative filtering or content-based model) into a Node.js backend, and how the React frontend would efficiently consume and display these recommendations. Discuss specific challenges you anticipate regarding model deployment, data freshness, and ensuring the system scales to handle moderate user traffic.",
+    "category": "technical",
+    "difficulty": "medium",
+    "level": 5,
+    "level_name": "Tech Intermediate",
+    "weight": 1.3,
+    "expected_keywords": [
+      "Machine Learning model integration",
+      "Node.js API design",
+      "React frontend consumption",
+      "Real-time recommendations",
+      "Scalability",
+      "Data latency/freshness",
+      "Model deployment strategies",
+      "System architecture"
+    ],
+    "order": 4
+  },
+  {
+    "question_id": "89f9bdce-2300-458a-a460-5608b402a03c_6_0",
+    "question": "Given your 2 years of experience and expertise in Machine Learning, Node.js, and React, design the architecture for a real-time, personalized content recommendation feature within a high-traffic web application. Explain how you would integrate a Machine Learning model (e.g., for user preference prediction or content matching) with a Node.js backend, and how the recommendations would be efficiently delivered and interactively updated on a React frontend. Detail the architectural considerations for ensuring scalability, low latency, and fault tolerance, leveraging your familiarity with technologies like Kubernetes or AWS.",
+    "category": "technical",
+    "difficulty": "medium",
+    "level": 6,
+    "level_name": "Tech Advanced",
+    "weight": 1.4,
+    "expected_keywords": [
+      "Machine Learning model deployment",
+      "Node.js API design",
+      "React frontend integration",
+      "Real-time data delivery",
+      "Scalability (e.g., horizontal scaling, caching)",
+      "Low latency optimization",
+      "Fault tolerance",
+      "Kubernetes/Docker orchestration",
+      "AWS services (e.g., EKS, Lambda, S3, RDS)",
+      "Data pipelines for ML",
+      "Microservices architecture"
+    ],
+    "order": 5
+  }
+]

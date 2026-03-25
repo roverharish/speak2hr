@@ -1,0 +1,106 @@
+[
+  {
+    "question_id": "9c2bd228-4c57-4a2e-8019-dec692bf5fd8_1_0",
+    "question": "With your 2 years of experience developing across various technologies including Node.js, React, and Machine Learning, what specifically motivates you to pursue this Software Engineer role, and how do you envision your diverse background contributing to our team?",
+    "category": "hr",
+    "difficulty": "easy",
+    "level": 1,
+    "level_name": "HR Basic",
+    "weight": 0.8,
+    "expected_keywords": [
+      "motivation",
+      "Software Engineer",
+      "2 years experience",
+      "Node.js",
+      "React",
+      "Machine Learning",
+      "team contribution",
+      "career goals"
+    ],
+    "order": 1
+  },
+  {
+    "question_id": "9c2bd228-4c57-4a2e-8019-dec692bf5fd8_2_0",
+    "question": "Given your 2 years of experience and exposure to technologies like Node.js, React, and Machine Learning, describe a situation where you had to collaborate with a cross-functional team to deliver a software solution. What was your specific contribution, and how did your broad skill set help in achieving the project goals?",
+    "category": "hr",
+    "difficulty": "medium",
+    "level": 2,
+    "level_name": "HR Behavioral",
+    "weight": 0.9,
+    "expected_keywords": [
+      "collaboration",
+      "cross-functional",
+      "Node.js",
+      "React",
+      "Machine Learning",
+      "problem-solving",
+      "communication",
+      "contribution",
+      "project goals",
+      "integration",
+      "design"
+    ],
+    "order": 2
+  },
+  {
+    "question_id": "9c2bd228-4c57-4a2e-8019-dec692bf5fd8_3_0",
+    "question": "Given your 2 years of experience with Node.js, can you explain the core concept of the event loop and how it enables Node.js's non-blocking I/O model for efficient backend operations?",
+    "category": "technical",
+    "difficulty": "easy",
+    "level": 3,
+    "level_name": "Tech Simple",
+    "weight": 1.0,
+    "expected_keywords": [
+      "Node.js",
+      "event loop",
+      "non-blocking I/O",
+      "asynchronous",
+      "single-threaded",
+      "concurrency",
+      "efficiency"
+    ],
+    "order": 3
+  },
+  {
+    "question_id": "9c2bd228-4c57-4a2e-8019-dec692bf5fd8_4_0",
+    "question": "Given your 2 years of experience as a Software Engineer and your proficiency in Node.js and SQL, walk us through how you would implement a basic RESTful API endpoint using Node.js to fetch a list of products from a SQL database and return it as a JSON response. What are the core components and steps you would consider?",
+    "category": "technical",
+    "difficulty": "easy",
+    "level": 4,
+    "level_name": "Tech Basic",
+    "weight": 1.1,
+    "expected_keywords": [
+      "Node.js",
+      "Express.js",
+      "RESTful API",
+      "SQL database",
+      "Database driver",
+      "JSON response",
+      "Asynchronous operations",
+      "Routing",
+      "Error handling"
+    ],
+    "order": 4
+  },
+  {
+    "question_id": "9c2bd228-4c57-4a2e-8019-dec692bf5fd8_5_0",
+    "question": "Given your 2 years of experience and skills in Machine Learning, Node.js, and AWS, describe how you would design and implement a real-time personalized content recommendation service. Detail the architectural choices, how you would integrate a pre-trained ML model (potentially developed with Python) into a scalable Node.js backend, and what strategies you'd employ for deployment on AWS to ensure low-latency performance.",
+    "category": "technical",
+    "difficulty": "medium",
+    "level": 5,
+    "level_name": "Tech Intermediate",
+    "weight": 1.3,
+    "expected_keywords": [
+      "Machine Learning model integration",
+      "Node.js backend",
+      "API design",
+      "Scalability",
+      "Latency optimization",
+      "AWS deployment",
+      "Data flow",
+      "Python for ML",
+      "Microservices"
+    ],
+    "order": 5
+  }
+]

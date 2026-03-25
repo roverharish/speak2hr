@@ -1,0 +1,185 @@
+{
+  "assessment_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e",
+  "user_id": "1763461032521",
+  "role": "Software Engineer",
+  "difficulty": "medium",
+  "category": "technical",
+  "questions": [
+    {
+      "question_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e_0",
+      "question": "You're debugging a legacy system and discover a block of code that performs a complex calculation but lacks any comments or documentation. You suspect it's causing an intermittent bug. What's your FIRST step towards understanding this code?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [],
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "logging",
+        "debugging",
+        "observability"
+      ],
+      "time_limit_seconds": 90,
+      "correct_answer": "Add logging statements to the code to track input values and output results at different stages of the calculation. Then try to reproduce the bug with the added logs."
+    },
+    {
+      "question_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e_1",
+      "question": "Which of the following is the LEAST likely reason to use a message queue like RabbitMQ or Kafka in a microservices architecture?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "Asynchronous communication between services",
+        "Decoupling services to improve resilience",
+        "Real-time data processing for immediate user feedback",
+        "Implementing RESTful APIs between all services"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "message queue",
+        "microservices",
+        "asynchronous"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "Implementing RESTful APIs between all services"
+    },
+    {
+      "question_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e_2",
+      "question": "Describe a situation where using a bloom filter would be beneficial in a software system.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [],
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "bloom filter",
+        "probabilistic data structure",
+        "cache"
+      ],
+      "time_limit_seconds": 75,
+      "correct_answer": "A bloom filter is beneficial when you need to efficiently check if an element is *possibly* present in a large set. This can be used as a cache for database queries or prevent unnecessary disk lookups."
+    },
+    {
+      "question_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e_3",
+      "question": "You're tasked with optimizing a function that calculates the Fibonacci sequence. Which of the following approaches would provide the GREATEST performance improvement?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "Using a recursive approach with memoization",
+        "Using a iterative approach with dynamic programming",
+        "Using a naive recursive approach",
+        "Using tail-call optimization (if supported by the language)"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Fibonacci sequence",
+        "optimization",
+        "dynamic programming"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "Using a iterative approach with dynamic programming"
+    },
+    {
+      "question_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e_4",
+      "question": "You are designing an e-commerce platform that needs to handle a large number of concurrent users. You are considering using a CDN (Content Delivery Network). Besides caching static assets, what other benefits might a CDN provide in this scenario?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [],
+      "question_type": "scenario",
+      "expected_keywords": [
+        "CDN",
+        "load balancing",
+        "DDoS",
+        "performance"
+      ],
+      "time_limit_seconds": 120,
+      "correct_answer": "A CDN can help distribute the load across multiple servers, reducing the load on the origin server. It can also improve the website's security by mitigating DDoS attacks."
+    },
+    {
+      "question_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e_5",
+      "question": "What is the primary difference between optimistic locking and pessimistic locking?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [],
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "optimistic locking",
+        "pessimistic locking",
+        "concurrency control"
+      ],
+      "time_limit_seconds": 75,
+      "correct_answer": "Optimistic locking assumes conflicts are rare and only checks for them before committing changes. Pessimistic locking assumes conflicts are common and acquires a lock before reading or writing."
+    },
+    {
+      "question_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e_6",
+      "question": "In the context of containerization (e.g., Docker), what is a 'layer' and why are they beneficial?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A security protocol used to isolate containers",
+        "A read-only component of an image, built on top of previous layers",
+        "A network configuration used to connect containers",
+        "A tool for managing container resource allocation"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Docker",
+        "containers",
+        "layers",
+        "image"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "A read-only component of an image, built on top of previous layers"
+    },
+    {
+      "question_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e_7",
+      "question": "Your team is building a highly available API. The current deployment strategy involves a rolling update. However, users are reporting brief periods of downtime during deployments. How can you modify the deployment strategy to minimize or eliminate downtime?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [],
+      "question_type": "scenario",
+      "expected_keywords": [
+        "blue-green deployment",
+        "zero downtime deployment",
+        "rolling update",
+        "high availability"
+      ],
+      "time_limit_seconds": 120,
+      "correct_answer": "Implement blue-green deployment. This strategy involves deploying a new version of the application (green) alongside the existing version (blue), and then switching traffic to the new version once it's ready. The old version can be kept as a fallback."
+    },
+    {
+      "question_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e_8",
+      "question": "Which of the following design patterns is most suitable for dynamically adding responsibilities to an object without modifying its structure?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "Factory Pattern",
+        "Observer Pattern",
+        "Decorator Pattern",
+        "Singleton Pattern"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Decorator Pattern",
+        "design patterns",
+        "dynamic behavior"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "Decorator Pattern"
+    },
+    {
+      "question_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e_9",
+      "question": "Explain how the CAP theorem affects the design of distributed systems. Give an example of a system that prioritizes Availability over Consistency.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [],
+      "question_type": "scenario",
+      "expected_keywords": [
+        "CAP theorem",
+        "distributed systems",
+        "consistency",
+        "availability",
+        "partition tolerance"
+      ],
+      "time_limit_seconds": 120,
+      "correct_answer": "The CAP theorem states that a distributed system can only guarantee two out of Consistency, Availability, and Partition Tolerance. Designing involves trade-offs. Example: DNS prioritizes availability. Even if some DNS servers are out of sync, the system remains available."
+    }
+  ],
+  "date": "2025-11-18T16:18:38.909177"
+}

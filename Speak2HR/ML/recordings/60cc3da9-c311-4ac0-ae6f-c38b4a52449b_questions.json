@@ -1,0 +1,177 @@
+[
+  {
+    "question_id": "60cc3da9-c311-4ac0-ae6f-c38b4a52449b_1_0",
+    "question": "test, considering your experience with TypeScript and your interest in embedded systems over the past 2 years, can you describe a specific project where you believe your TypeScript skills could be effectively applied to solve a common challenge in embedded systems development, and what that challenge might be?",
+    "category": "hr",
+    "difficulty": "easy",
+    "level": 1,
+    "level_name": "HR Basic",
+    "order": 1,
+    "weight": 0.8,
+    "expected_keywords": [
+      "TypeScript",
+      "embedded systems",
+      "project",
+      "challenge",
+      "problem-solving",
+      "application"
+    ]
+  },
+  {
+    "question_id": "60cc3da9-c311-4ac0-ae6f-c38b4a52449b_2_0",
+    "question": "test, with your 2 years of experience, embedded systems often require working with legacy code. Tell me about a time you had to integrate TypeScript with an existing codebase, perhaps one not originally designed to work with it. Using the STAR method, describe the situation, your specific tasks, the actions you took to overcome any challenges, and the result of your efforts. What did you learn about integrating TypeScript in such environments, and how might that experience apply to our embedded systems development?",
+    "category": "hr",
+    "difficulty": "medium",
+    "level": 2,
+    "level_name": "HR Behavioral",
+    "order": 2,
+    "weight": 0.9,
+    "expected_keywords": [
+      "TypeScript",
+      "legacy code",
+      "integration",
+      "challenges",
+      "STAR method",
+      "embedded systems",
+      "problem-solving",
+      "communication",
+      "collaboration",
+      "adaptation"
+    ]
+  },
+  {
+    "question_id": "60cc3da9-c311-4ac0-ae6f-c38b4a52449b_3_0",
+    "question": "Considering your 2 years of experience with TypeScript, how would you use TypeScript to improve the maintainability and readability of code within an embedded systems project, especially when dealing with hardware interactions?",
+    "category": "technical",
+    "difficulty": "easy",
+    "level": 3,
+    "level_name": "Tech Simple",
+    "order": 3,
+    "weight": 1.0,
+    "expected_keywords": [
+      "TypeScript",
+      "maintainability",
+      "readability",
+      "embedded systems",
+      "hardware interaction",
+      "type safety",
+      "interfaces"
+    ]
+  },
+  {
+    "question_id": "60cc3da9-c311-4ac0-ae6f-c38b4a52449b_4_0",
+    "question": "Considering your experience with TypeScript, describe how you would use it to develop a basic communication protocol (e.g., serial communication) between an embedded system and a host computer, highlighting the advantages and disadvantages of using TypeScript in this context compared to a language like C.",
+    "category": "technical",
+    "difficulty": "easy",
+    "level": 4,
+    "level_name": "Tech Basic",
+    "order": 4,
+    "weight": 1.1,
+    "expected_keywords": [
+      "TypeScript",
+      "embedded systems",
+      "communication protocol",
+      "serial communication",
+      "advantages",
+      "disadvantages",
+      "C",
+      "type safety",
+      "performance",
+      "memory management"
+    ]
+  },
+  {
+    "question_id": "60cc3da9-c311-4ac0-ae6f-c38b4a52449b_5_0",
+    "question": "Considering your experience with TypeScript, and imagining you are tasked with creating a configuration tool for an embedded system's peripherals, such as setting up UART baud rates or SPI clock speeds. How would you architect a TypeScript-based system that allows developers to define these configurations in a type-safe and maintainable way?  Specifically, address how you would represent peripheral configurations as TypeScript types, and how you would handle potential hardware limitations or dependencies within your configuration system to prevent invalid configurations from being applied.",
+    "category": "technical",
+    "difficulty": "medium",
+    "level": 5,
+    "level_name": "Tech Intermediate",
+    "order": 5,
+    "weight": 1.3,
+    "expected_keywords": [
+      "TypeScript",
+      "embedded systems",
+      "configuration",
+      "type-safe",
+      "UART",
+      "SPI",
+      "hardware limitations",
+      "data validation",
+      "peripheral configuration"
+    ]
+  },
+  {
+    "question_id": "60cc3da9-c311-4ac0-ae6f-c38b4a52449b_6_0",
+    "question": "Considering your TypeScript experience, how would you approach designing a real-time data processing pipeline for an embedded system, where sensor data is continuously streamed and needs to be analyzed for anomaly detection? Describe the architecture, data structures, and TypeScript features you would leverage to ensure performance and reliability, especially considering the limited resources typically available in embedded environments.",
+    "category": "technical",
+    "difficulty": "medium",
+    "level": 6,
+    "level_name": "Tech Advanced",
+    "order": 6,
+    "weight": 1.4,
+    "expected_keywords": [
+      "real-time data processing",
+      "embedded systems",
+      "TypeScript",
+      "architecture",
+      "data structures",
+      "anomaly detection",
+      "performance optimization",
+      "resource constraints"
+    ]
+  },
+  {
+    "question_id": "60cc3da9-c311-4ac0-ae6f-c38b4a52449b_7_0",
+    "question": "Considering your 2 years of experience with TypeScript, describe how you would design a system for managing real-time sensor data acquisition and processing on an embedded device, specifically addressing potential memory constraints and ensuring data integrity in a resource-limited environment. What trade-offs would you consider between using TypeScript directly on the embedded device versus using it to generate C/C++ code for deployment?",
+    "category": "technical",
+    "difficulty": "hard",
+    "level": 7,
+    "level_name": "Tech Expert",
+    "order": 7,
+    "weight": 1.6,
+    "expected_keywords": [
+      "TypeScript",
+      "embedded systems",
+      "real-time",
+      "sensor data",
+      "memory management",
+      "data integrity",
+      "resource-limited",
+      "trade-offs",
+      "C/C++ code generation",
+      "performance optimization"
+    ]
+  },
+  {
+    "question_id": "60cc3da9-c311-4ac0-ae6f-c38b4a52449b_8_0",
+    "question": "Imagine you're developing an embedded system for a resource-constrained IoT device using TypeScript. Due to memory limitations, you need to optimize a critical module that currently uses JSON for data serialization and deserialization. This module handles real-time sensor data processing. Given TypeScript's type system and your experience, how would you refactor this module to minimize memory footprint and improve performance, while maintaining data integrity? Detail your approach, including specific data structures, serialization/deserialization strategies, and explain how you would address potential challenges like data corruption or loss during transmission. Focus on techniques native to TypeScript that would aid in optimization.",
+    "category": "technical",
+    "difficulty": "hard",
+    "level": 8,
+    "level_name": "Problem Solving",
+    "order": 8,
+    "weight": 1.7,
+    "expected_keywords": [
+      "TypeScript",
+      "embedded systems",
+      "IoT",
+      "JSON optimization",
+      "memory footprint",
+      "performance",
+      "data serialization",
+      "data deserialization",
+      "data structures",
+      "data integrity",
+      "sensor data",
+      "real-time processing",
+      "data corruption",
+      "data loss",
+      "binary serialization",
+      "Protocol Buffers",
+      "MessagePack",
+      "ArrayBuffer",
+      "Typed Arrays"
+    ]
+  }
+]

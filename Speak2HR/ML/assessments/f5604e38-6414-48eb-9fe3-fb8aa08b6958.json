@@ -1,0 +1,200 @@
+{
+  "assessment_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958",
+  "user_id": "ec5192e7-083c-4931-982a-d7ce418659cd",
+  "role": "Software Engineer",
+  "difficulty": "medium",
+  "category": "technical",
+  "questions": [
+    {
+      "question_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958_0",
+      "question": "Which principle states that a software entity (class, module, function, etc.) should be open for extension, but closed for modification?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A) Single Responsibility Principle",
+        "B) Liskov Substitution Principle",
+        "C) Open/Closed Principle",
+        "D) Interface Segregation Principle"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "SOLID",
+        "Open/Closed Principle",
+        "Extension",
+        "Modification"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "C) Open/Closed Principle"
+    },
+    {
+      "question_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958_1",
+      "question": "What does 'idempotency' mean in the context of an API endpoint?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A) The endpoint can only be called once",
+        "B) Calling the endpoint multiple times with the same parameters has the same effect as calling it once",
+        "C) The endpoint's response is always the same regardless of input",
+        "D) The endpoint is designed to be highly available"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Idempotency",
+        "API",
+        "Endpoint",
+        "Multiple Calls"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "B) Calling the endpoint multiple times with the same parameters has the same effect as calling it once"
+    },
+    {
+      "question_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958_2",
+      "question": "How does 'backpressure' manifest in a data streaming or reactive system, and what is its significance?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Backpressure",
+        "Data Streaming",
+        "Reactive Systems",
+        "Producer-Consumer",
+        "System Stability"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "Backpressure occurs when a consumer of data cannot process items as quickly as the producer generates them, leading to a build-up of unconsumed data. Its significance lies in preventing system overload, memory exhaustion, and potential crashes by signaling the producer to slow down or buffer data, ensuring stable operation."
+    },
+    {
+      "question_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958_3",
+      "question": "Your team is considering adopting a 'shift-left' approach to quality assurance. What does this mean in practice, and what changes would it bring to your development process?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "scenario",
+      "expected_keywords": [
+        "Shift-left",
+        "Quality Assurance",
+        "SDLC",
+        "Automated Testing",
+        "Static Analysis",
+        "Developer Testing",
+        "Prevention"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "'Shift-left' in quality assurance means moving testing and quality activities earlier in the software development lifecycle (SDLC). In practice, this would involve: 1) **Early involvement of QA**: QA engineers participate in requirements gathering and design discussions. 2) **Developer-led testing**: Emphasizing unit, integration, and contract tests written by developers. 3) **Automated testing**: Integrating more automated tests into the CI/CD pipeline, running them frequently. 4) **Static code analysis**: Using linters and static analysis tools as part of commit hooks or PR checks. 5) **Performance and security testing**: Incorporating these earlier, rather than as a final step. This shifts the focus from finding bugs late to preventing them from being introduced."
+    },
+    {
+      "question_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958_4",
+      "question": "In object-oriented programming, what is the main purpose of the Strategy design pattern?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A) To provide a unified interface to a set of interfaces in a subsystem",
+        "B) To define a family of algorithms, encapsulate each one, and make them interchangeable",
+        "C) To ensure a class has only one instance and provides a global point of access to it",
+        "D) To attach new behaviors to objects by placing these objects inside wrapper objects"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Strategy Pattern",
+        "Design Patterns",
+        "Algorithms",
+        "Encapsulation"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "B) To define a family of algorithms, encapsulate each one, and make them interchangeable"
+    },
+    {
+      "question_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958_5",
+      "question": "Explain the concept of 'technical debt' and how it impacts software development over time.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Technical Debt",
+        "Code Quality",
+        "Rework",
+        "Maintainability",
+        "Development Velocity"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "Technical debt refers to the implied cost of additional rework caused by choosing an easy but limited solution now instead of using a better approach that would take longer. Over time, it can accumulate, making the codebase harder to maintain, understand, and extend, leading to slower development cycles, increased bugs, and reduced team velocity."
+    },
+    {
+      "question_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958_6",
+      "question": "Which architectural style is characterized by a central 'event bus' or 'message broker' that facilitates communication between loosely coupled components?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A) Layered Architecture",
+        "B) Monolithic Architecture",
+        "C) Event-Driven Architecture",
+        "D) Peer-to-Peer Architecture"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Event-Driven",
+        "Architecture",
+        "Message Broker",
+        "Loose Coupling"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "C) Event-Driven Architecture"
+    },
+    {
+      "question_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958_7",
+      "question": "What is a 'deadlock' in concurrent programming, and how can it be prevented or resolved?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Deadlock",
+        "Concurrent Programming",
+        "Mutual Exclusion",
+        "Resource Contention",
+        "Prevention"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "A deadlock occurs when two or more competing actions are waiting for each other to finish, and thus neither ever does. It can be prevented by ensuring that at least one of the four Coffman conditions (mutual exclusion, hold and wait, no preemption, circular wait) is not met, for example, by acquiring resources in a consistent order across all threads or using timeouts and retries for resource acquisition."
+    },
+    {
+      "question_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958_8",
+      "question": "Your team is experiencing frequent merge conflicts when working on a large codebase, especially on configuration files and shared utility classes. What strategies or tools would you suggest to mitigate these conflicts and improve team productivity?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "scenario",
+      "expected_keywords": [
+        "Merge Conflicts",
+        "Codebase",
+        "Git",
+        "Feature Branching",
+        "Code Ownership",
+        "Configuration Management",
+        "Productivity"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "To mitigate frequent merge conflicts, I would propose several strategies: 1) **Smaller, more frequent commits and pull requests**: This reduces the scope of changes in each PR, making conflicts less likely and easier to resolve. 2) **Feature branching with shorter lifespans**: Encourage merging feature branches back to `main` quickly. 3) **Code ownership/module boundaries**: Clearly define ownership for specific modules or files to reduce concurrent modifications. 4) **Automated formatting/linters**: Tools like Prettier or ESLint can standardize code style, reducing stylistic conflicts. 5) **Configuration Management**: For configuration files, consider using templating engines or environment variables to inject environment-specific values at deployment time, rather than committing environment-specific changes to source control. 6) **Pair programming**: Can reduce divergent code paths."
+    },
+    {
+      "question_id": "f5604e38-6414-48eb-9fe3-fb8aa08b6958_9",
+      "question": "What are the main benefits of using a container orchestration platform like Kubernetes compared to managing individual Docker containers manually?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Kubernetes",
+        "Container Orchestration",
+        "Docker",
+        "Scalability",
+        "Automation"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "Kubernetes provides automated deployment, scaling, and management of containerized applications. Its main benefits include self-healing capabilities, load balancing, service discovery, automated rollouts and rollbacks, and efficient resource utilization across a cluster, significantly simplifying operations at scale."
+    }
+  ],
+  "date": "2026-02-26T16:02:25.462381"
+}

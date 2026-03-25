@@ -1,0 +1,100 @@
+{
+  "assessment_id": "947886aa-c441-415c-b00a-79948c4e925c",
+  "user_id": "1763461032521",
+  "total_questions": 10,
+  "correct_answers": 0,
+  "score_percentage": 0.0,
+  "category_breakdown": {
+    "technical": {
+      "total_questions": 10,
+      "average_score": 0.0,
+      "percentage": 0.0
+    }
+  },
+  "detailed_feedback": [
+    {
+      "question": "You are building a real-time collaborative document editor. Concurrent users might modify the same section. Describe your strategy to handle conflicting changes, considering both eventual consistency and minimizing user frustration. What data structures and algorithms might you employ to achieve this?",
+      "your_answer": "dgvjgdv",
+      "score": 0.0,
+      "feedback": "The answer is nonsensical and does not address the question about handling conflicting changes in a real-time collaborative document editor. It doesn't mention any relevant concepts or strategies.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which of the following scenarios is MOST suitable for using a NoSQL document database over a relational database?",
+      "your_answer": "B. Storing sensor data from IoT devices with varying attributes.",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: B",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Explain the concept of 'backpressure' in reactive programming. Why is it important and how can it be implemented?",
+      "your_answer": "dvv",
+      "score": 0.0,
+      "feedback": "The answer 'dvv' is insufficient and doesn't address the question about backpressure in reactive programming. It doesn't explain the concept, its importance, or implementation methods. A correct answer should define backpressure as a mechanism to prevent a fast data producer from overwhelming a slower consumer, explain its significance in ensuring system stability and resource management, and describe different backpressure strategies such as buffering, dropping, or using a request-based pull model.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Consider you have a microservice architecture where a 'Order Service' depends on 'Inventory Service'. The Inventory Service becomes temporarily unavailable. What strategies would you employ to handle this failure and prevent cascading failures in the Order Service?",
+      "your_answer": "dvvd",
+      "score": 0.0,
+      "feedback": "The answer 'dvvd' does not provide any meaningful strategies for handling the failure of the Inventory Service and preventing cascading failures in the Order Service. It doesn't mention any of the expected keywords like Circuit Breaker, Retry, or Fallbacks. A good answer would describe techniques like implementing a Circuit Breaker pattern, using retries with exponential backoff, providing fallback mechanisms such as returning default inventory or displaying a user-friendly error message, and potentially implementing message queuing for asynchronous communication.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is the purpose of a 'sidecar' proxy in a service mesh architecture?",
+      "your_answer": "dvdv",
+      "score": 0.0,
+      "feedback": "The answer 'dvdv' is not a valid response. It does not explain the purpose of a sidecar proxy in a service mesh architecture. A correct answer should describe the role of sidecar proxies in handling cross-cutting concerns like observability, traffic management, and security, thus decoupling these concerns from the application code itself.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which data structure would be the MOST efficient for implementing a Least Recently Used (LRU) cache with O(1) average time complexity for both get and put operations?",
+      "your_answer": "C. Hash Table and Doubly Linked List",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: C",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "You are tasked with optimizing a database query that retrieves data from a large table. The query currently takes a long time to execute. Besides adding indexes, what other optimization techniques can you apply to improve its performance?",
+      "your_answer": "dvv",
+      "score": 0.0,
+      "feedback": "The answer 'dvv' does not provide any valid database optimization techniques. While the prompt mentions indexing, which is a valid optimization technique, the response doesn't even allude to it or any other possible solutions. The expected keywords are missing from the answer.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What are the key differences between symmetric and asymmetric encryption, and when would you choose one over the other?",
+      "your_answer": "dv",
+      "score": 0.0,
+      "feedback": "The answer 'dv' provides no information about symmetric or asymmetric encryption. It doesn't mention key concepts like public/private keys, key exchange, or the fundamental differences between the two encryption types. A good answer would explain that symmetric encryption uses the same key for encryption and decryption, while asymmetric encryption uses a public/private key pair. It would also discuss the speed differences and typical use cases.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which of the following is NOT a common use case for message queues (e.g., RabbitMQ, Kafka)?",
+      "your_answer": "B. Handling asynchronous tasks",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: D",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Explain the concept of 'Infrastructure as Code' (IaC) and provide examples of tools used for implementing it.",
+      "your_answer": "B. Managing and provisioning infrastructure through code, rather than manual processes.",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: B",
+      "category": "technical",
+      "difficulty": "medium"
+    }
+  ],
+  "improvement_areas": [
+    "Focus on technical questions - current score: 0.0%"
+  ],
+  "date": "2025-11-19T12:16:02.984688"
+}

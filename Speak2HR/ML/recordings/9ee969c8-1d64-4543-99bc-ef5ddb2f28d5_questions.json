@@ -1,0 +1,41 @@
+[
+  {
+    "question_id": "9ee969c8-1d64-4543-99bc-ef5ddb2f28d5_1_0",
+    "question": "Harish, given your 0 years of professional experience, what specifically about the Data Scientist role excites you, and how do you plan to leverage your foundational skills in Python, Machine Learning, and Data Analysis, along with your familiarity with tools like Docker and AWS, to make an immediate impact in this position?",
+    "category": "hr",
+    "difficulty": "easy",
+    "level": 1,
+    "level_name": "HR Basic",
+    "weight": 0.8,
+    "expected_keywords": [
+      "Motivation",
+      "Aspiration",
+      "Python",
+      "Machine Learning",
+      "Data Analysis",
+      "Learning agility",
+      "Contribution"
+    ],
+    "order": 1
+  },
+  {
+    "question_id": "9ee969c8-1d64-4543-99bc-ef5ddb2f28d5_2_0",
+    "question": "Harish, considering your foundational skills and 0 years of professional experience, tell me about an academic or personal project where you utilized Python and Machine Learning to address a real-world problem. Describe a specific challenge you faced in cleaning or preparing the data, or in optimizing your model's performance. Explain the steps you took to overcome this challenge, the tools or libraries you leveraged (e.g., Python, Docker for environment management), and what you learned from the experience.",
+    "category": "hr",
+    "difficulty": "medium",
+    "level": 2,
+    "level_name": "HR Behavioral",
+    "weight": 0.9,
+    "expected_keywords": [
+      "Academic/Personal Project",
+      "Python",
+      "Machine Learning",
+      "Data Analysis",
+      "Problem Solving",
+      "Model Optimization",
+      "Docker",
+      "Learnings/Outcome"
+    ],
+    "order": 2
+  }
+]

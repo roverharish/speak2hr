@@ -1,0 +1,54 @@
+[
+  {
+    "question_id": "3284806c-5197-486f-be18-6ee591e670fb_1_0",
+    "question": "Considering your experience with TypeScript, how do you see its potential application in the embedded systems field, and what specific challenges might you anticipate when integrating it with embedded systems development given your 2 years in the field?",
+    "level": 1,
+    "level_name": "HR Basic",
+    "category": "hr",
+    "difficulty": "easy",
+    "weight": 0.8,
+    "transcription": "it will record whatever that is you're listening to.",
+    "audio_evaluation": {
+      "relevance": 0.5,
+      "clarity": 0.5,
+      "confidence": 0.5,
+      "technical_accuracy": 0.5,
+      "strengths": [],
+      "improvements": [
+        "Could not evaluate properly"
+      ],
+      "overall_feedback": "Evaluation failed"
+    },
+    "emotion_analysis": {
+      "dominant_emotion": "angry",
+      "emotion_distribution": {
+        "angry": 1.0
+      },
+      "average_confidence": 99.46624643012923,
+      "total_frames_analyzed": 1,
+      "emotion_timeline": [
+        {
+          "timestamp": 0.0,
+          "emotion": "angry",
+          "confidence": 99.46624643012923
+        }
+      ],
+      "engagement_score": 0.0,
+      "stress_indicators": [
+        "Signs of frustration",
+        "High negative emotion ratio"
+      ]
+    },
+    "relevance_score": 0.5,
+    "clarity_score": 0.5,
+    "confidence_score": 0.5,
+    "technical_accuracy_score": 0.5,
+    "keyword_usage_score": 0.0,
+    "emotion_score": 0.06,
+    "weighted_score": 0.32480000000000003,
+    "session_id": "session_1763534638882",
+    "timestamp": "2025-11-19T12:14:58.690053",
+    "video_duration": -9223372036854776.0,
+    "audio_duration": -9223372036854776.0
+  }
+]

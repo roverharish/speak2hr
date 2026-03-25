@@ -1,0 +1,21 @@
+[
+  {
+    "question_id": "97f0dc99-ce8f-438c-b9d2-ca8b0efe272c_1_0",
+    "question": "Harish, with 0 years of professional experience, you've already developed a strong foundation in Python, Machine Learning, and Data Analysis, alongside exploring technologies like Docker and AWS. What specifically motivated you to pursue a Data Scientist role at this stage of your career, and how do you envision leveraging these diverse technical skills to contribute effectively, despite your lack of direct industry experience?",
+    "category": "hr",
+    "difficulty": "easy",
+    "level": 1,
+    "level_name": "HR Basic",
+    "weight": 0.8,
+    "expected_keywords": [
+      "motivation",
+      "passion for data science",
+      "Python",
+      "Machine Learning",
+      "Data Analysis",
+      "learning agility",
+      "contribution"
+    ],
+    "order": 1
+  }
+]

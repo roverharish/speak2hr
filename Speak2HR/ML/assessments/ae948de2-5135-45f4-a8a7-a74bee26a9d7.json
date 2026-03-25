@@ -1,0 +1,201 @@
+{
+  "assessment_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7",
+  "user_id": "d6f681ea-be49-488d-8572-8ede451a2be9",
+  "role": "Data Scientist",
+  "difficulty": "medium",
+  "category": "technical",
+  "questions": [
+    {
+      "question_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7_0",
+      "question": "Briefly explain the concept of \"bagging\" in ensemble methods and how it helps reduce variance in predictions.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Ensemble Methods",
+        "Bagging",
+        "Bootstrap Aggregating",
+        "Variance Reduction",
+        "Overfitting"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "Bagging (Bootstrap Aggregating) involves training multiple base models (e.g., decision trees) on different bootstrap samples (random samples with replacement) of the original training data. The final prediction is an aggregation (e.g., voting or averaging) of these individual models. By training on slightly different datasets, the individual models' errors and biases are somewhat decorrelated, and averaging their predictions helps smooth out variance and reduce overfitting."
+    },
+    {
+      "question_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7_1",
+      "question": "Consider a Pandas DataFrame `df` with a column 'timestamp' (datetime objects) and 'value'. To calculate the 3-day rolling average of 'value' but *only* for weekdays, which combination of methods would be most efficient?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "df['value'].rolling('3D').mean() then filter by df['timestamp'].dt.dayofweek < 5",
+        "df.set_index('timestamp').resample('D').mean().rolling(window=3).mean() then filter",
+        "df[df['timestamp'].dt.dayofweek < 5].set_index('timestamp').rolling('3D').mean()",
+        "Create a custom rolling function using apply with a weekday check inside."
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Pandas",
+        "rolling average",
+        "time series",
+        "weekdays",
+        "filtering"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "C"
+    },
+    {
+      "question_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7_2",
+      "question": "Beyond latency and throughput, what is one often-overlooked challenge when deploying a machine learning model into a production environment, especially in a regulated industry?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Model Deployment",
+        "Versioning",
+        "Rollback",
+        "Auditability",
+        "Data Governance",
+        "Compliance"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "One often-overlooked challenge is ensuring robust versioning and a clear rollback strategy for models and their associated data/code dependencies. In regulated industries, auditability and the ability to revert to previous known-good states are critical. Another challenge is ensuring data governance and compliance with regulations like GDPR/HIPAA for data used by the model."
+    },
+    {
+      "question_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7_3",
+      "question": "You are tasked with identifying customer segments for a marketing campaign, but you don't have pre-defined labels for \"good\" or \"bad\" segments. Describe how you would approach this problem, justifying your choice of learning paradigm and outlining key steps.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "scenario",
+      "expected_keywords": [
+        "Unsupervised Learning",
+        "Clustering",
+        "Customer Segmentation",
+        "K-Means",
+        "Feature Engineering",
+        "Dimensionality Reduction",
+        "Interpretation",
+        "Marketing Campaign"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "1. Learning Paradigm: Unsupervised Learning (Clustering) is appropriate as there are no pre-defined labels; the goal is to discover inherent groupings. 2. Key Steps: Data collection & preprocessing (handle missing values, scale features). Feature engineering (e.g., RFM scores). Optional dimensionality reduction (PCA, UMAP). Clustering algorithm selection (K-Means, DBSCAN, Hierarchical Clustering). Optimal K determination (Silhouette Score, Elbow Method). Interpretation & profiling of clusters to define segments. Validation with domain experts and use for tailored marketing strategies."
+    },
+    {
+      "question_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7_4",
+      "question": "When applying PCA (Principal Component Analysis) for dimensionality reduction, what is a key assumption about the data that, if violated, might lead to suboptimal results?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Dimensionality Reduction",
+        "PCA",
+        "Linear Relationships",
+        "Non-linear data"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "PCA assumes that the principal components capture variance in a linear fashion. If the underlying structure of the data is non-linear (e.g., data points lie on a curved manifold), PCA might fail to effectively reduce dimensionality while preserving meaningful relationships."
+    },
+    {
+      "question_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7_5",
+      "question": "In a Bayesian A/B test, what is the primary advantage of using a Beta-Binomial conjugate prior for conversion rates, compared to frequentist hypothesis testing?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "It requires fewer samples to achieve statistical significance.",
+        "It directly provides the probability that variant B is better than variant A.",
+        "It eliminates the need for a control group.",
+        "It is less susceptible to Type I errors."
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Bayesian A/B test",
+        "Beta-Binomial",
+        "probability",
+        "decision making"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "B"
+    },
+    {
+      "question_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7_6",
+      "question": "Distinguish between a NoSQL document database (e.g., MongoDB) and a columnar database (e.g., Apache Cassandra, AWS Redshift) in the context of typical machine learning data storage and retrieval patterns.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "NoSQL",
+        "Document Database",
+        "Columnar Database",
+        "Feature Store",
+        "Analytical Queries",
+        "Data Warehousing"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "NoSQL document databases are flexible, schema-less, and ideal for storing nested, semi-structured data like JSON, often used for feature stores or user profiles where individual records are accessed. Columnar databases store data column by column, optimizing for analytical queries that aggregate across many rows for specific columns, making them suitable for large-scale analytical workloads, data warehousing, and feature aggregations for model training."
+    },
+    {
+      "question_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7_7",
+      "question": "Which of the following is the *primary* benefit of using a feature store in an MLOps pipeline?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "Reduces model training time by pre-calculating features.",
+        "Ensures consistency of features between training and inference environments.",
+        "Automatically selects the best features for a given model.",
+        "Provides a UI for data scientists to explore raw data."
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "Feature Store",
+        "MLOps",
+        "consistency",
+        "training-inference skew"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "B"
+    },
+    {
+      "question_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7_8",
+      "question": "What is the \"reproducibility crisis\" in machine learning research, and why is it a significant concern for ethical AI development and deployment?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "Reproducibility Crisis",
+        "Ethical AI",
+        "Fairness",
+        "Robustness",
+        "Transparency"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "The reproducibility crisis refers to the difficulty or inability to replicate the results of published machine learning research, often due to undisclosed code, data, hyperparameter settings, or environmental dependencies. This is a concern for ethical AI because if models cannot be reliably reproduced, it's difficult to verify their fairness, robustness, and safety, potentially leading to the deployment of biased or unreliable systems in critical applications."
+    },
+    {
+      "question_id": "ae948de2-5135-45f4-a8a7-a74bee26a9d7_9",
+      "question": "Your city wants to implement a predictive policing system using historical crime data to identify high-risk areas. What are the significant ethical concerns you would raise as a data scientist, and how would you mitigate them?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "scenario",
+      "expected_keywords": [
+        "Ethical AI",
+        "Predictive Policing",
+        "Bias",
+        "Fairness",
+        "Transparency",
+        "Explainability",
+        "Privacy",
+        "Mitigation",
+        "Social Impact"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "1. Ethical Concerns: Bias amplification (historical policing bias leading to over-policing of marginalized communities), lack of transparency/explainability (black box model decisions), privacy concerns (use of personal data). 2. Mitigation Strategies: Rigorous bias auditing and fairness metrics during training (e.g., equalized odds), use interpretable models or explainability techniques (LIME/SHAP), community engagement, data minimization/anonymization, ensuring human oversight and override capabilities for all model recommendations."
+    }
+  ],
+  "date": "2026-03-25T20:07:58.486383"
+}

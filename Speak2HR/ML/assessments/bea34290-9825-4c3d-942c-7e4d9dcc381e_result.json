@@ -1,0 +1,100 @@
+{
+  "assessment_id": "bea34290-9825-4c3d-942c-7e4d9dcc381e",
+  "user_id": "1763461032521",
+  "total_questions": 10,
+  "correct_answers": 1,
+  "score_percentage": 10.0,
+  "category_breakdown": {
+    "technical": {
+      "total_questions": 10,
+      "average_score": 0.15,
+      "percentage": 15.0
+    }
+  },
+  "detailed_feedback": [
+    {
+      "question": "You're debugging a legacy system and discover a block of code that performs a complex calculation but lacks any comments or documentation. You suspect it's causing an intermittent bug. What's your FIRST step towards understanding this code?",
+      "your_answer": "d",
+      "score": 0.5,
+      "feedback": "Evaluation failed",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which of the following is the LEAST likely reason to use a message queue like RabbitMQ or Kafka in a microservices architecture?",
+      "your_answer": "Implementing RESTful APIs between all services",
+      "score": 1.0,
+      "feedback": "Correct!",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Describe a situation where using a bloom filter would be beneficial in a software system.",
+      "your_answer": "d",
+      "score": 0.0,
+      "feedback": "The answer 'd' does not describe a situation where a bloom filter would be beneficial. Bloom filters are probabilistic data structures often used to efficiently test whether an element is a member of a set. A good answer would describe a specific use case where this property is useful, such as in a cache system to reduce unnecessary lookups.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "You're tasked with optimizing a function that calculates the Fibonacci sequence. Which of the following approaches would provide the GREATEST performance improvement?",
+      "your_answer": "Using a naive recursive approach",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: Using a iterative approach with dynamic programming",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "You are designing an e-commerce platform that needs to handle a large number of concurrent users. You are considering using a CDN (Content Delivery Network). Besides caching static assets, what other benefits might a CDN provide in this scenario?",
+      "your_answer": "d",
+      "score": 0.0,
+      "feedback": "The answer 'd' is insufficient. A CDN provides several benefits beyond static asset caching, including load balancing to distribute traffic, DDoS protection to mitigate attacks, and improved performance due to geographically distributed servers. The answer needs to elaborate on these benefits.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is the primary difference between optimistic locking and pessimistic locking?",
+      "your_answer": "d",
+      "score": 0.0,
+      "feedback": "The answer 'd' does not explain the difference between optimistic and pessimistic locking. Optimistic locking assumes conflicts are rare and checks for modifications before committing changes. Pessimistic locking assumes conflicts are common and acquires a lock before accessing data to prevent modifications by others.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "In the context of containerization (e.g., Docker), what is a 'layer' and why are they beneficial?",
+      "your_answer": "A network configuration used to connect containers",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: A read-only component of an image, built on top of previous layers",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Your team is building a highly available API. The current deployment strategy involves a rolling update. However, users are reporting brief periods of downtime during deployments. How can you modify the deployment strategy to minimize or eliminate downtime?",
+      "your_answer": "d",
+      "score": 0.0,
+      "feedback": "The answer 'd' doesn't provide any information about how to minimize or eliminate downtime during deployments. A better answer would have suggested deployment strategies like blue-green deployment, canary deployments, or other techniques for achieving zero downtime.",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which of the following design patterns is most suitable for dynamically adding responsibilities to an object without modifying its structure?",
+      "your_answer": "Singleton Pattern",
+      "score": 0.0,
+      "feedback": "Incorrect. Correct answer: Decorator Pattern",
+      "category": "technical",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Explain how the CAP theorem affects the design of distributed systems. Give an example of a system that prioritizes Availability over Consistency.",
+      "your_answer": "d",
+      "score": 0.0,
+      "feedback": "The answer 'd' is insufficient and doesn't address the question about the CAP theorem, distributed systems, consistency, availability, partition tolerance, or provide an example. A complete answer should explain the CAP theorem, how it influences system design, and give a relevant example.",
+      "category": "technical",
+      "difficulty": "medium"
+    }
+  ],
+  "improvement_areas": [
+    "Focus on technical questions - current score: 15.0%"
+  ],
+  "date": "2025-11-18T16:24:24.008012"
+}

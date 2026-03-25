@@ -1,0 +1,29 @@
+[
+  {
+    "question_id": "499bfaa7-bbff-47d6-b890-992c57993833_7_0",
+    "question": "Leveraging your 2 years of experience with Machine Learning, Node.js, React, and Kubernetes, imagine you need to design a highly scalable, real-time personalized content recommendation engine. How would you architect the entire system, from data ingestion and ML model training/re-training pipelines (considering technologies like Python for ML and Data Analysis, SQL for data storage) to the low-latency serving layer using Node.js, and the deployment strategy on AWS with Kubernetes? Discuss the critical trade-offs you would make regarding model serving infrastructure, data consistency vs. availability for recommendations, and how you would ensure the system's observability and resilience.",
+    "category": "technical",
+    "difficulty": "hard",
+    "level": 7,
+    "level_name": "Tech Expert",
+    "weight": 1.6,
+    "expected_keywords": [
+      "Machine Learning models",
+      "Node.js API",
+      "React integration",
+      "Kubernetes deployment",
+      "AWS services",
+      "Data pipelines",
+      "Scalability",
+      "Real-time processing",
+      "Observability",
+      "Resilience",
+      "Trade-offs",
+      "Data consistency",
+      "Model versioning",
+      "SQL database design",
+      "Python for ML"
+    ],
+    "order": 1
+  }
+]

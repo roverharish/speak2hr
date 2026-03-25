@@ -1,0 +1,206 @@
+{
+  "assessment_id": "60d6f024-76e2-477b-a64e-af444ecda616",
+  "user_id": "ec5192e7-083c-4931-982a-d7ce418659cd",
+  "role": "Software Engineer",
+  "difficulty": "medium",
+  "category": "technical",
+  "questions": [
+    {
+      "question_id": "60d6f024-76e2-477b-a64e-af444ecda616_0",
+      "question": "A high-traffic API experiences frequent denial-of-service attempts and legitimate bursts of traffic, leading to service degradation. Design a robust rate-limiting mechanism for this API, considering its deployment across multiple instances.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "scenario",
+      "expected_keywords": [
+        "rate limiting",
+        "API Gateway",
+        "Redis",
+        "distributed system",
+        "Leaky Bucket",
+        "Token Bucket",
+        "429",
+        "monitoring"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "The solution should involve a distributed rate-limiting mechanism. Key components: 1. **Reverse Proxy/API Gateway:** Use Nginx, Envoy, or an cloud API Gateway (AWS API Gateway, Azure API Management) to intercept requests. 2. **Rate Limiting Algorithm:** Implement a 'Leaky Bucket' or 'Token Bucket' algorithm. 3. **Distributed Store:** Use a high-performance distributed cache like Redis to store rate-limiting counters globally across all API instances. Each request decrements a token count or adds to a bucket, with a background process replenishing tokens/emptying the bucket at a fixed rate. 4. **Identifier:** Rate limit by client IP, API key, or authenticated user ID. 5. **Error Handling:** Return 429 Too Many Requests and include `Retry-After` headers. 6. **Monitoring & Alerting:** Track rate-limiting events to identify abuse patterns."
+    },
+    {
+      "question_id": "60d6f024-76e2-477b-a64e-af444ecda616_1",
+      "question": "Explain the role of a 'sidecar' pattern in a service mesh architecture.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "sidecar pattern",
+        "service mesh",
+        "microservices",
+        "network traffic",
+        "observability",
+        "security"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "In a service mesh, a sidecar is a secondary container deployed alongside the primary application container within the same pod (or host). Its role is to intercept all inbound and outbound network traffic for the application, handling cross-cutting concerns like service discovery, load balancing, traffic management, circuit breaking, security (mTLS), and observability (metrics, tracing). This offloads these complexities from the application code, allowing developers to focus on business logic and enabling consistent policy enforcement across heterogeneous services."
+    },
+    {
+      "question_id": "60d6f024-76e2-477b-a64e-af444ecda616_2",
+      "question": "How would you design a system to detect and prevent 'race conditions' in a multi-threaded application updating shared resources?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "race conditions",
+        "multi-threaded",
+        "shared resources",
+        "synchronization",
+        "mutexes",
+        "locks",
+        "atomic operations",
+        "testing"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "To detect and prevent race conditions, the primary goal is to ensure only one thread accesses a critical section of code at a time. This can be achieved using synchronization primitives like mutexes, semaphores, or locks. For shared data structures, consider using concurrent collections (e.g., `ConcurrentHashMap`). Atomic operations can also be used for simple variable updates. Code reviews and static analysis tools can help detect potential race conditions. Thorough unit and integration testing with stress scenarios are crucial for detection, sometimes using thread sanitizers or specific testing frameworks."
+    },
+    {
+      "question_id": "60d6f024-76e2-477b-a64e-af444ecda616_3",
+      "question": "A high cyclomatic complexity value for a function primarily indicates which of the following?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A. The function executes very quickly.",
+        "B. The function has a high number of input parameters.",
+        "C. The function is highly coupled with other modules.",
+        "D. The function has a large number of independent paths, making it complex and harder to test."
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "cyclomatic complexity",
+        "code quality",
+        "maintainability",
+        "testing"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "D"
+    },
+    {
+      "question_id": "60d6f024-76e2-477b-a64e-af444ecda616_4",
+      "question": "Which technique is commonly used to mitigate the 'cold start' problem in serverless functions?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A. Increasing the function's memory allocation",
+        "B. Implementing a complex retry mechanism for function calls",
+        "C. Provisioning concurrency or 'warming up' functions periodically",
+        "D. Switching to a different programming language for the function"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "serverless",
+        "cold start",
+        "mitigation",
+        "provisioned concurrency",
+        "warming"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "C"
+    },
+    {
+      "question_id": "60d6f024-76e2-477b-a64e-af444ecda616_5",
+      "question": "Compare and contrast two different approaches to managing configuration in a cloud-native application, highlighting their suitability for different scenarios.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "configuration management",
+        "cloud-native",
+        "environment variables",
+        "config server",
+        "dynamic configuration",
+        "suitability"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "Two approaches are environment variables and a dedicated configuration server (e.g., Spring Cloud Config, Consul). Environment variables are simple, portable, and suitable for basic key-value pairs, often injected by container orchestrators or CI/CD pipelines. They work well for immutable deployments but can be cumbersome for dynamic updates or sensitive data. A configuration server provides centralized, versioned, and often dynamic configuration, allowing applications to fetch updates without restarts. This is ideal for complex, multi-service environments needing frequent, controlled changes or different profiles, but adds operational overhead and another dependency."
+    },
+    {
+      "question_id": "60d6f024-76e2-477b-a64e-af444ecda616_6",
+      "question": "A new feature requires processing user activity events (clicks, views) in near real-time for personalized recommendations. Design a scalable architecture using event streams.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "scenario",
+      "expected_keywords": [
+        "event streams",
+        "scalable architecture",
+        "real-time processing",
+        "Kafka",
+        "Flink",
+        "recommendations",
+        "feature store",
+        "data lake"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "1. **Event Producers:** User-facing applications (web, mobile) publish raw activity events to a highly scalable, fault-tolerant event streaming platform (e.g., Apache Kafka, AWS Kinesis). Events should be structured (e.g., JSON) and include user ID, event type, timestamp, and relevant data. 2. **Stream Processing Engine:** A stream processing framework (e.g., Apache Flink, Kafka Streams, Spark Streaming) consumes events from the raw event stream. - **Real-time Aggregation:** Aggregate events per user, session, or time window (e.g., last 5 minutes of activity). - **Feature Engineering:** Extract features relevant for recommendations (e.g., categories viewed, time spent). - **Recommendation Model Inference:** Potentially integrate with a pre-trained recommendation model to generate initial recommendations. 3. **Feature Store/Recommendation Cache:** Store processed features and real-time recommendations in a fast, low-latency data store (e.g., Redis, DynamoDB) optimized for read access. 4. **Recommendation Service:** A microservice queries the feature store/cache to serve personalized recommendations to user-facing applications. 5. **Historical Data Lake:** Persist raw and processed events to a data lake (e.g., S3) for batch analytics, model retraining, and auditing. 6. **Monitoring:** End-to-end monitoring of event latency, throughput, and consumer lag."
+    },
+    {
+      "question_id": "60d6f024-76e2-477b-a64e-af444ecda616_7",
+      "question": "Discuss the implications of 'cache invalidation' being a hard problem and suggest a robust strategy for a common web application scenario.",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "cache invalidation",
+        "distributed systems",
+        "stale data",
+        "TTL",
+        "cache-aside",
+        "versioning"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "Cache invalidation is hard because ensuring cached data is always fresh and consistent with the source, especially in distributed systems, is complex. Implications include serving stale data, inconsistent user experiences, and increased debugging difficulty. A robust strategy for a web application might involve a combination of: 1) Time-to-Live (TTL) for less critical data, 2) Cache-aside pattern with explicit invalidation (e.g., via a publish/subscribe mechanism or direct API calls) upon data writes, and 3) Versioning cache keys for immutable data, where new versions simply point to new data, avoiding explicit invalidation."
+    },
+    {
+      "question_id": "60d6f024-76e2-477b-a64e-af444ecda616_8",
+      "question": "For a database table containing user comments, which indexing strategy would be most suitable for efficiently searching for keywords within the comment text?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": [
+        "A. B-tree index on the comment_id column",
+        "B. Hash index on the user_id column",
+        "C. Full-text index on the comment_text column",
+        "D. Clustered index on the timestamp column"
+      ],
+      "question_type": "mcq",
+      "expected_keywords": [
+        "database",
+        "indexing",
+        "full-text search",
+        "performance"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "C"
+    },
+    {
+      "question_id": "60d6f024-76e2-477b-a64e-af444ecda616_9",
+      "question": "What are the challenges of performing distributed transactions across multiple microservices, and how can they be mitigated?",
+      "category": "technical",
+      "difficulty": "medium",
+      "options": null,
+      "question_type": "short_answer",
+      "expected_keywords": [
+        "distributed transactions",
+        "microservices",
+        "ACID",
+        "Saga pattern",
+        "eventual consistency",
+        "2PC"
+      ],
+      "time_limit_seconds": 60,
+      "correct_answer": "Challenges include ensuring atomicity, consistency, isolation, and durability (ACID) across independent services, dealing with network failures, and managing rollback logic. Mitigations often involve sacrificing strong ACID guarantees for eventual consistency. Common patterns include: 1) **Saga Pattern:** A sequence of local transactions where each step publishes an event, and compensation transactions are used to undo previous steps if a failure occurs. 2) **Two-Phase Commit (2PC):** While providing strong consistency, it's often avoided in microservices due to its blocking nature and single point of failure. 3) **Idempotent operations:** To allow safe retries."
+    }
+  ],
+  "date": "2026-02-25T20:47:22.466873"
+}
